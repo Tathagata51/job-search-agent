@@ -1,0 +1,25 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Compiled Python bytecode
+*.pyc
+__pycache__/
+
+# Distribution and packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Editor/IDE specific files
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# Configuration files (sensitive)
+.env
